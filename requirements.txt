@@ -1,0 +1,37 @@
+# RAG Académico v2 - Con scraper Moodle
+# Python 3.10+
+
+# Core RAG
+langchain>=1.0.0
+langchain-community>=0.4.0
+langchain-text-splitters>=1.0.0
+langchain-classic>=1.0.0
+
+# Vector Store
+chromadb>=0.5.0
+
+# Embeddings
+sentence-transformers>=2.7.0
+
+# LLM Local (Ollama)
+ollama>=0.2.0
+
+# PDF Processing
+pypdf>=4.0.1
+pdfplumber>=0.10.3
+
+# Interface
+streamlit>=1.30.0
+
+# Web Scraping (Moodle)
+selenium>=4.16.0
+webdriver-manager>=4.0.1
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+
+# Security
+python-dotenv>=1.0.0
+cryptography>=41.0.7
+
+# Utilities
+tiktoken>=0.5.2
